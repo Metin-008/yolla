@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "app",
-    "slug": "app",
+    "name": "Yolla",
+    "slug": "yolla",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,29 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Yaxınlıqdakı sürücüləri göstərmək üçün məkanınız lazımdır."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Profil şəkli seçmək üçün şəkillərinizə giriş lazımdır.",
+          "cameraPermission": "Profil şəkli çəkmək üçün kameraya giriş lazımdır."
+        }
+      ],
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Etibarlı şəxsi seçmək üçün kontaktlara giriş lazımdır."
+        }
+      ]
+    ],
+    "scheme": "yolla"
   }
 }
