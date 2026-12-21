@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { FormScreen, INK, LINE, Tap } from '../../src/components/ui';
+import { FormScreen, INK, LINE, Tap } from '../../src/components/ui/ui';
 import { topics } from '../../src/data/settings';
 import { px } from '../../src/theme';
 

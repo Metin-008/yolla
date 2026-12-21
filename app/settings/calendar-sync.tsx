@@ -3,9 +3,9 @@ import { useRouter } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { CarCalendar } from '../../src/components/Illustrations';
-import { Toggle } from '../../src/components/Toggle';
-import { INK, Tap } from '../../src/components/ui';
+import { CarCalendar } from '../../src/components/ui/Illustrations';
+import { Toggle } from '../../src/components/ui/Toggle';
+import { INK, Tap } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

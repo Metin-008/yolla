@@ -3,9 +3,9 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { GRAY, GREEN, INK, Tap } from '../../src/components/ui';
-import { CarSide } from '../../src/components/CarSide';
-import { SupportHeader, TILE } from '../../src/components/SupportUI';
+import { GRAY, GREEN, INK, Tap } from '../../src/components/ui/ui';
+import { CarSide } from '../../src/components/map/CarSide';
+import { SupportHeader, TILE } from '../../src/components/ui/SupportUI';
 import { supportMonths } from '../../src/data/support';
 import { px } from '../../src/theme';
 

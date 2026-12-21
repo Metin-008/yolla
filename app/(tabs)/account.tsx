@@ -3,7 +3,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { CameraPlus, Tap, usePickPhoto } from '../../src/components/ui';
+import { CameraPlus, Tap, usePickPhoto } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { accountExtra, accountMain, user } from '../../src/data/mock';

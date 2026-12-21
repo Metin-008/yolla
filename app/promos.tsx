@@ -3,7 +3,7 @@ import { useRouter } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { INK, Tap } from '../src/components/ui';
+import { INK, Tap } from '../src/components/ui/ui';
 import { useProfile } from '../src/store';
 import { px } from '../src/theme';
 

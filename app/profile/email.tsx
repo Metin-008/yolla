@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
-import { FormScreen, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui';
+import { FormScreen, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

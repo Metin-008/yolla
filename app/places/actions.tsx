@@ -4,7 +4,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeOut, SlideInDown, SlideOutDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { INK, LINE, Tap } from '../../src/components/ui';
+import { INK, LINE, Tap } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

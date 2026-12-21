@@ -3,7 +3,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, GREEN, INK, LINE } from '../../src/components/ui';
+import { GRAY, GREEN, INK, LINE } from '../../src/components/ui/ui';
 import { nearby } from '../../src/data/places';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

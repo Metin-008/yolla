@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { INK } from '../../src/components/ui';
-import { SupportHeader, TripRow } from '../../src/components/SupportUI';
+import { INK } from '../../src/components/ui/ui';
+import { SupportHeader, TripRow } from '../../src/components/ui/SupportUI';
 import { supportMonths } from '../../src/data/support';
 import { px } from '../../src/theme';
 

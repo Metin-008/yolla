@@ -3,7 +3,7 @@ import { useRouter } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GREEN, INK, LINE } from '../src/components/ui';
+import { GREEN, INK, LINE } from '../src/components/ui/ui';
 import { px } from '../src/theme';
 
 const BG = '#F7F8F8';

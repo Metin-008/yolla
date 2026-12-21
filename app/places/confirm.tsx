@@ -6,9 +6,9 @@ import { Alert, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, Vie
 import MapView, { PROVIDER_DEFAULT, Region } from 'react-native-maps';
 import Animated, { FadeInUp } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, GREEN, INK, PrimaryButton, Tap } from '../../src/components/ui';
-import { PlaceSearchSheet } from '../../src/components/PlaceSearchSheet';
-import { Toggle } from '../../src/components/Toggle';
+import { GRAY, GREEN, INK, PrimaryButton, Tap } from '../../src/components/ui/ui';
+import { PlaceSearchSheet } from '../../src/components/map/PlaceSearchSheet';
+import { Toggle } from '../../src/components/ui/Toggle';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

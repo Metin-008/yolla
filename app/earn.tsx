@@ -1,7 +1,7 @@
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { Alert, StyleSheet, Text } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { FormScreen, INK, LINE, Tap } from '../src/components/ui';
+import { FormScreen, INK, LINE, Tap } from '../src/components/ui/ui';
 import { px } from '../src/theme';
 
 const rows = ['Yolla sürücüsü ol', 'Yolla Yemək kuryeri ol'];

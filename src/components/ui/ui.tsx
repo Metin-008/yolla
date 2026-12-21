@@ -6,8 +6,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
 import { Alert } from 'react-native';
-import { useProfile } from '../store';
-import { px } from '../theme';
+import { useProfile } from '../../store';
+import { px } from '../../theme';
 
 export const INK = '#1B1B1B';
 export const GRAY = '#5E5E5E';
@@ -85,10 +85,10 @@ export function PrimaryButton({ label, onPress, disabled }: { label: string; onP
 }
 
 /** Radio düymə: seçiləndə nöqtə yaylanma ilə böyüyür. */
-export function Radio({ on }: { on: boolean }) {
+export function Radio({ on, animated = true }: { on: boolean; animated?: boolean }) {
   return (
     <View style={[styles.radio, on && { backgroundColor: GREEN, borderColor: GREEN }]}>
-      {on && <Animated.View entering={ZoomIn.springify().damping(12)} exiting={ZoomOut.duration(120)} style={styles.dot} />}
+      {on && (animated ? <Animated.View entering={ZoomIn.springify().damping(12)} exiting={ZoomOut.duration(120)} style={styles.dot} /> : <View style={styles.dot} />)}
     </View>
   );
 }

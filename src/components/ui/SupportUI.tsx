@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GRAY, GREEN, INK, LINE, Tap } from './ui';
-import { px } from '../theme';
+import { px } from '../../theme';
 
 export const TILE = '#EEEFEF';
 

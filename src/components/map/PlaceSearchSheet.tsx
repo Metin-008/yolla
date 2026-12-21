@@ -3,9 +3,9 @@ import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { FlatList, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import Animated, { FadeIn, FadeOut, SlideInDown, SlideOutDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, GREEN, INK, LINE } from './ui';
-import { PoolItem, searchPool } from '../data/places';
-import { px } from '../theme';
+import { GRAY, GREEN, INK, LINE } from '../ui/ui';
+import { PoolItem, searchPool } from '../../data/places';
+import { px } from '../../theme';
 
 function Hl({ text, q, style }: { text: string; q: string; style: any }) {
   const t = q.trim();

@@ -1,6 +1,6 @@
 import { Platform, Pressable, Switch, View } from 'react-native';
 import Animated, { interpolate, interpolateColor, useAnimatedStyle, useDerivedValue, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
-import { px } from '../theme';
+import { px } from '../../theme';
 
 const GREEN = '#1F7A55';
 const OFF = '#E4E4E6';

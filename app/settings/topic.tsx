@@ -1,8 +1,8 @@
 import { useLocalSearchParams } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { FormScreen, INK, LINE } from '../../src/components/ui';
-import { Toggle } from '../../src/components/Toggle';
+import { FormScreen, INK, LINE } from '../../src/components/ui/ui';
+import { Toggle } from '../../src/components/ui/Toggle';
 import { channelLabel, topics } from '../../src/data/settings';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

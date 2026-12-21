@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Alert, StyleSheet, Text, TextInput } from 'react-native';
-import { FormScreen, GRAY, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui';
+import { FormScreen, GRAY, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui/ui';
 import { allSupportTrips } from '../../src/data/support';
 import { px } from '../../src/theme';
 

@@ -2,7 +2,7 @@ import { useRouter } from 'expo-router';
 import { Text } from 'react-native';
 import { useState } from 'react';
 import { Alert, StyleSheet, TextInput } from 'react-native';
-import { FormScreen, GRAY, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui';
+import { FormScreen, GRAY, GREEN, INK, PrimaryButton, TILE } from '../../src/components/ui/ui';
 import { px } from '../../src/theme';
 
 export default function Other() {

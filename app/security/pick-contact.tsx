@@ -4,7 +4,7 @@ import * as Contacts from 'expo-contacts';
 import { useRouter } from 'expo-router';
 import { FlatList, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, GREEN, INK, LINE, TILE } from '../../src/components/ui';
+import { GRAY, GREEN, INK, LINE, TILE } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

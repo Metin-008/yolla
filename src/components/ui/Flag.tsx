@@ -1,6 +1,6 @@
 import { Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { countryByCode } from '../data/countries';
+import { countryByCode } from '../../data/countries';
 
 function AzStripes({ w, h, rounded }: { w: number; h: number; rounded: number }) {
   const band = h / 3;

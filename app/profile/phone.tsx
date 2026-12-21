@@ -3,9 +3,9 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
-import { RoundFlag } from '../../src/components/Flag';
+import { RoundFlag } from '../../src/components/ui/Flag';
 import { countryByCode } from '../../src/data/countries';
-import { FormScreen, GRAY, GREEN, INK, LINE, PrimaryButton, Radio, TILE, Tap } from '../../src/components/ui';
+import { FormScreen, GRAY, GREEN, INK, LINE, PrimaryButton, Radio, TILE, Tap } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

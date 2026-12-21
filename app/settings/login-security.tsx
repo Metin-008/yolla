@@ -4,7 +4,7 @@ import { useRouter } from 'expo-router';
 import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GREEN, INK, LINE, Tap } from '../../src/components/ui';
+import { GREEN, INK, LINE, Tap } from '../../src/components/ui/ui';
 import { px } from '../../src/theme';
 
 const RED = '#B3182D';

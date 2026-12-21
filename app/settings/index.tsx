@@ -4,7 +4,8 @@ import { useRouter } from 'expo-router';
 import { Linking, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, INK, LINE, Tap } from '../../src/components/ui';
+import { GRAY, INK, LINE, Tap } from '../../src/components/ui/ui';
+import { useAuth } from '../../src/auth';
 import { initialProfile, useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 
@@ -23,6 +24,7 @@ export default function Settings() {
   const [langInfo, setLangInfo] = useState(false);
   const [logoutAsk, setLogoutAsk] = useState(false);
   const { update } = useProfile();
+  const { signOut } = useAuth();
   return (
     <View style={{ flex: 1, backgroundColor: '#F1F2F2' }}>
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: px(80) }}>
@@ -85,8 +87,7 @@ export default function Settings() {
               onPress={() => {
                 setLogoutAsk(false);
                 update(initialProfile);
-                router.dismissAll();
-                router.replace('/');
+                signOut(); // örtük gəlir, altda giriş qrupu bağlanır, qeydiyyat ekranı açılır
               }}
               style={[styles.dGreen, { backgroundColor: '#B3182D' }]}
             >

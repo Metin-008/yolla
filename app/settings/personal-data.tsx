@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { SheetHeader } from '../../src/components/sheet';
-import { Toggle } from '../../src/components/Toggle';
-import { GREEN, INK, PrimaryButton } from '../../src/components/ui';
+import { SheetHeader } from '../../src/components/sheets/sheet';
+import { Toggle } from '../../src/components/ui/Toggle';
+import { GREEN, INK, PrimaryButton } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

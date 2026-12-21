@@ -3,8 +3,8 @@ import { useRouter } from 'expo-router';
 import { Alert, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { BusinessHero } from '../src/components/Illustrations';
-import { GREEN, INK, PrimaryButton, Tap } from '../src/components/ui';
+import { BusinessHero } from '../src/components/ui/Illustrations';
+import { GREEN, INK, PrimaryButton, Tap } from '../src/components/ui/ui';
 import { px } from '../src/theme';
 
 const items = [

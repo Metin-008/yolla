@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated';
-import { FormScreen, GREEN, INK } from '../../src/components/ui';
-import { Toggle } from '../../src/components/Toggle';
+import { FormScreen, GREEN, INK } from '../../src/components/ui/ui';
+import { Toggle } from '../../src/components/ui/Toggle';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

@@ -5,8 +5,8 @@ import * as ImagePicker from 'expo-image-picker';
 import { Alert, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { useModalTop } from '../src/components/sheet';
-import { GRAY, GREEN, INK, PrimaryButton, TILE, useKeyboardOpen } from '../src/components/ui';
+import { useModalTop } from '../src/components/sheets/sheet';
+import { GRAY, GREEN, INK, PrimaryButton, TILE, useKeyboardOpen } from '../src/components/ui/ui';
 import { useProfile } from '../src/store';
 import { px } from '../src/theme';
 

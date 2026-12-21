@@ -2,8 +2,8 @@ import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { GRAY, INK } from '../../src/components/ui';
-import { ListRow, SupportHeader } from '../../src/components/SupportUI';
+import { GRAY, INK } from '../../src/components/ui/ui';
+import { ListRow, SupportHeader } from '../../src/components/ui/SupportUI';
 import { allSupportTrips, issues } from '../../src/data/support';
 import { px } from '../../src/theme';
 

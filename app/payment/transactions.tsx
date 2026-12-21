@@ -2,9 +2,9 @@ import { useState } from 'react';
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated';
-import { BalanceInfoBody } from '../../src/components/BalanceInfoBody';
-import { SheetHeader } from '../../src/components/sheet';
-import { GREEN, INK } from '../../src/components/ui';
+import { BalanceInfoBody } from '../../src/components/ui/BalanceInfoBody';
+import { SheetHeader } from '../../src/components/sheets/sheet';
+import { GREEN, INK } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

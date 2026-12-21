@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { useRouter } from 'expo-router';
 import { StyleSheet, View } from 'react-native';
-import { BalanceInfoBody } from '../../src/components/BalanceInfoBody';
-import { SheetHeader } from '../../src/components/sheet';
+import { BalanceInfoBody } from '../../src/components/ui/BalanceInfoBody';
+import { SheetHeader } from '../../src/components/sheets/sheet';
 
 export default function BalanceInfo() {
   const router = useRouter();

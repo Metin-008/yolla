@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { SheetHeader } from '../../src/components/sheet';
-import { INK, LINE } from '../../src/components/ui';
+import { SheetHeader } from '../../src/components/sheets/sheet';
+import { INK, LINE } from '../../src/components/ui/ui';
 import { relations } from '../../src/data/languages';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

@@ -3,7 +3,7 @@ import { useRouter } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { GRAY, GREEN, INK, LINE, PrimaryButton, Tap } from '../../src/components/ui';
+import { GRAY, GREEN, INK, LINE, PrimaryButton, Tap } from '../../src/components/ui/ui';
 import { px } from '../../src/theme';
 
 const MINT = '#E8F5EE';

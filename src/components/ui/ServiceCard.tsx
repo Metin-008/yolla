@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { colors, px } from '../theme';
+import { colors, px } from '../../theme';
 
 type Props = {
   title: string;

@@ -1,5 +1,5 @@
 import { View } from 'react-native';
-import { px } from '../theme';
+import { px } from '../../theme';
 
 /** Xəritədə yuxarıdan görünən sadə avtomobil işarəsi. */
 export function CarTop({ size = 1 }: { size?: number }) {

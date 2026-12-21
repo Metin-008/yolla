@@ -1,6 +1,6 @@
 import { View } from 'react-native';
-import { CarSide } from './CarSide';
-import { px } from '../theme';
+import { CarSide } from '../map/CarSide';
+import { px } from '../../theme';
 
 /** Çamadanlı xanım (öz sadə çəkimim). */
 export function Traveler() {

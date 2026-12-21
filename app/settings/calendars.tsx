@@ -1,8 +1,8 @@
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { FormScreen, INK, PrimaryButton } from '../../src/components/ui';
-import { Traveler } from '../../src/components/Illustrations';
+import { FormScreen, INK, PrimaryButton } from '../../src/components/ui/ui';
+import { Traveler } from '../../src/components/ui/Illustrations';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

@@ -1,7 +1,7 @@
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
-import { INK } from '../../src/components/ui';
-import { ListRow, SupportHeader } from '../../src/components/SupportUI';
+import { INK } from '../../src/components/ui/ui';
+import { ListRow, SupportHeader } from '../../src/components/ui/SupportUI';
 import { px } from '../../src/theme';
 
 export default function Help() {

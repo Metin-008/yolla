@@ -1,7 +1,7 @@
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 import { INK, LINE } from './ui';
-import { px } from '../theme';
+import { px } from '../../theme';
 
 const chips = [
   ['#fff', '#E5316B', 'iD'],

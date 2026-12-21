@@ -1,11 +1,11 @@
 import { useMemo, useState } from 'react';
 import { Ionicons } from '@expo/vector-icons';
-import { SheetHeader } from '../../src/components/sheet';
+import { SheetHeader } from '../../src/components/sheets/sheet';
 import { useRouter } from 'expo-router';
 import { Pressable, SectionList, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { RoundFlag } from '../../src/components/Flag';
-import { GRAY, GREEN, INK } from '../../src/components/ui';
+import { RoundFlag } from '../../src/components/ui/Flag';
+import { GRAY, GREEN, INK } from '../../src/components/ui/ui';
 import { countries, groupByLetter } from '../../src/data/countries';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

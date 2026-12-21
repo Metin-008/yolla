@@ -3,7 +3,7 @@ import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { useRouter } from 'expo-router';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { FormScreen, GRAY, INK, LINE, PrimaryButton, Radio } from '../../src/components/ui';
+import { FormScreen, GRAY, INK, LINE, PrimaryButton, Radio } from '../../src/components/ui/ui';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';
 

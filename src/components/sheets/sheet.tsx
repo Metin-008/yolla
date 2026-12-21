@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { Platform, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { INK, LINE, Tap } from './ui';
-import { px } from '../theme';
+import { INK, LINE, Tap } from '../ui/ui';
+import { px } from '../../theme';
 
 /** iOS-da modal özü yuxarıda boşluq verir; Android-də status bar qədər əlavə edirik. */
 export function useModalTop() {

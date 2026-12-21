@@ -1,8 +1,8 @@
 import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { StyleSheet, Text } from 'react-native';
-import { RectFlag } from '../../src/components/Flag';
-import { FormScreen, GRAY, INK, LINE, PrimaryButton, Tap } from '../../src/components/ui';
+import { RectFlag } from '../../src/components/ui/Flag';
+import { FormScreen, GRAY, INK, LINE, PrimaryButton, Tap } from '../../src/components/ui/ui';
 import { countryByCode } from '../../src/data/countries';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

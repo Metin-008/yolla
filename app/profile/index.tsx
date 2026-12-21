@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useRouter } from 'expo-router';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
-import { CameraPlus, FormScreen, GRAY, GREEN, INK, LINE, Tap, usePickPhoto } from '../../src/components/ui';
+import { CameraPlus, FormScreen, GRAY, GREEN, INK, LINE, Tap, usePickPhoto } from '../../src/components/ui/ui';
 import { countryByCode } from '../../src/data/countries';
 import { useProfile } from '../../src/store';
 import { px } from '../../src/theme';

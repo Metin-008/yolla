@@ -2,8 +2,8 @@ import { Ionicons } from '@expo/vector-icons';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { PromoHero } from '../src/components/Illustrations';
-import { INK, LINE, PrimaryButton } from '../src/components/ui';
+import { PromoHero } from '../src/components/ui/Illustrations';
+import { INK, LINE, PrimaryButton } from '../src/components/ui/ui';
 import { useProfile } from '../src/store';
 import { px } from '../src/theme';
 
